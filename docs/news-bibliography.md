@@ -69,7 +69,7 @@ The notice proposes 12 science and technology projects for approval. It does not
 
 The displayed image is a lossless crop of the original list at pixel bounds (0, 522, 1312, 584), retaining only row 7. No names from other rows, announcement contact details or chat content are published in this new image. It uses the existing 3:1 contain frame and opens the full safe crop on click.
 
-## AAAI-27 acceptance and Zhejiang provincial foundation notice (2026-12-01)
+## AAAI 2027 acceptance and Zhejiang provincial foundation notice (2026-12-01)
 
-- `halluprop-aaai-2027`: The author confirmed AAAI-27 acceptance and supplied the matching submission. The News date is the posting date, December 1, 2026. The conference record retains the [public arXiv version](https://arxiv.org/abs/2607.26836) as its paper link. The thumbnail is a crop of Figure 2, page 3, from that public version.
+- `halluprop-aaai-2027`: The author confirmed AAAI 2027 acceptance and supplied the matching submission. The News date is the posting date, December 1, 2026. The thumbnail is a crop of Figure 2, page 3, from the paper. The paper link is temporarily omitted at the author’s request.
 - `qian-zjnsf-young-c-2027`: The [Zhejiang Provincial Natural Science Foundation notice](https://zjnsf.kjt.zj.gov.cn/insiis7/api/site/v1/post/detail?categoryId=2018515&postId=1577378000574349312) is dated December 1, 2026, and states a December 1–7 public comment period. The first proposed funding list, Young Scientists Fund (Category C), page 67, row 926, identifies Peng Qian, Zhejiang Gongshang University, and application QN27F020087. The English project title is a translation. The thumbnail contains only that row; the notice describes proposed funding.
