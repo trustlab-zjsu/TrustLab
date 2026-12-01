@@ -20,7 +20,7 @@ export const projects:Project[] = [
   id:'halluprop',name:'HalluProp',title:'Inferring Hallucination Risks Before Agents Interact',
   en:'Before Agents Speak: Pre-hoc Failure Risk Inference in Multi-Agent Systems',
   authors:'Shi Lin, Chenpei Wang, Peng Qian, Dezhang Kong, Minghao Li, Yufeng Li, Xun Wang',
-  paper:'https://arxiv.org/abs/2607.26836',area:'Trustworthy Agents',researchAreas:['agent-trust'],status:'Preprint · 2026',kind:'preprint',
+  paper:'https://arxiv.org/abs/2607.26836',area:'Trustworthy Agents',researchAreas:['agent-trust'],status:'AAAI Conference on Artificial Intelligence · 2027',kind:'conference',
   summary:'Use role semantics and communication topology to infer intrinsic agent risks and their potential propagation.',
   problem:'A local error can spread through a multi-agent communication network. Evaluating answers only after interaction ends provides limited guidance for preventive system configuration.',
   method:[
@@ -362,6 +362,22 @@ const publicationNewsDates:Record<string,string> = {
 
 // Historical paper entries describe publication, not unverified acceptance dates.
 const newsItems:NewsItem[] = [
+ {
+  id:'halluprop-aaai-2027',date:'2026-12-01',dateLabel:'Posted',
+  title:'HalluProp accepted at AAAI-27',
+  body:'“Before Agents Speak: Pre-hoc Failure Risk Inference in Multi-Agent Systems” has been accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27). HalluProp estimates which agents are likely to fail and how hallucination risks may spread before the agents interact.',
+  href:'https://arxiv.org/abs/2607.26836',linkLabel:'Paper on arXiv',
+  image:'/news/halluprop-overview.png',imageAlt:'HalluProp framework for estimating individual agent failure risks and their potential propagation before interaction',
+  imageWidth:2424,imageHeight:1146,imageSource:'https://arxiv.org/pdf/2607.26836'
+ },
+ {
+  id:'qian-zjnsf-young-c-2027',date:'2026-12-01',dateLabel:'Posted',
+  title:'Peng Qian’s project proposed for funding under the Zhejiang Young Scientists Fund (Category C)',
+  body:'Peng Qian’s project, “Evolution Mechanisms of Anomalous Behavior and Trustworthy Verification in On-Chain Cross-Contract Interactions” (QN27F020087), appears on the first proposed funding list of the 2027 Zhejiang Provincial Natural Science Foundation in the Young Scientists Fund (Category C). The public comment period is December 1–7, 2026.',
+  href:'https://zjnsf.kjt.zj.gov.cn/insiis7/api/site/v1/post/detail?categoryId=2018515&postId=1577378000574349312',linkLabel:'Official proposed funding notice',
+  image:'/news/qian-zjnsf-young-c-2027.png',imageAlt:'Row 926 of the official proposed funding list showing project QN27F020087, Peng Qian, and Zhejiang Gongshang University',
+  imageWidth:2222,imageHeight:121,thumbnailAspectRatio:3
+ },
  {
   id:'qian-zju-open-project-2026',date:'2026-11-03',dateLabel:'Posted',
   title:'Peng Qian’s open research project approved by The State Key Laboratory of Blockchain and Data Security, Zhejiang University',
