@@ -426,7 +426,7 @@ export const news:NewsItem[] = newsItems.map(item => {
  return size ? {...dated,imageWidth:size[0],imageHeight:size[1]} : dated;
 }).sort(compareNewsDates);
 
-export type Member = {name:string;photo:string;research:string;homepage?:string;scholar?:string;email?:string;year?:string};
+export type Member = {name:string;photo:string;research?:string;homepage?:string;scholar?:string;email?:string;year?:string};
 export const memberGroups:{id:string;title:string;members:Member[]}[] = [
  {id:'phd',title:'Ph.D. Students',members:[{name:'Shi Lin (林石)',photo:'/members/lin-shi.jpg',year:'2025',research:'LLM Safety & Security · Trustworthy Agent Systems',homepage:'XXX',scholar:'https://scholar.google.com/citations?user=00pnoYAAAAAJ&hl=zh-CN',email:'XXX'}]},
  {id:'masters',title:'Graduate Students',members:[
@@ -437,5 +437,8 @@ export const memberGroups:{id:string;title:string;members:Member[]}[] = [
  ]},
  {id:'undergraduates',title:'Undergraduate Students',members:[
   {name:'Chengyu Wu (吴承宇)',photo:'/members/wu-chengyu.jpg',year:'2024',research:'Blockchain & Smart Contract Security',homepage:'XXX',email:'XXX'},
+  {name:'Siru Pan (潘思茹)',photo:'/members/pan-siru.jpg'},
+  {name:'Ziqi Wu (吴子琦)',photo:'/members/wu-ziqi.jpg'},
+  {name:'Song Zhang (张松)',photo:'/members/zhang-song.jpg'},
  ]}
 ];

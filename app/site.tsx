@@ -299,8 +299,8 @@ function Members() {
       {known(member.homepage) ? <a href={member.homepage} target="_blank" rel="noreferrer">
         <div className="member-portrait"><Portrait className="member-photo" photo={member.photo} name={member.name} /></div><h3><PersonName name={member.name} /></h3>
       </a> : <><div className="member-portrait"><Portrait className="member-photo" photo={member.photo} name={member.name} /></div><h3><PersonName name={member.name} /></h3></>}
-      <p className="member-year">{known(member.year) ? member.year + ' Cohort' : 'XXX'}</p>
-      <p className="member-research">{member.research}</p>
+      {known(member.year) && <p className="member-year">{member.year} Cohort</p>}
+      {known(member.research) && <p className="member-research">{member.research}</p>}
       {known(member.scholar) && <a href={member.scholar} className="text-link" target="_blank" rel="noreferrer"><ScholarIcon />Google Scholar<ArrowUpRight size={13} /></a>}
     </article>)}</div>
   </section>)}</>;
