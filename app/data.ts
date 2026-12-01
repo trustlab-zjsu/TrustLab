@@ -440,5 +440,6 @@ export const memberGroups:{id:string;title:string;members:Member[]}[] = [
   {name:'Siru Pan (潘思茹)',photo:'/members/pan-siru.jpg'},
   {name:'Ziqi Wu (吴子琦)',photo:'/members/wu-ziqi.jpg'},
   {name:'Song Zhang (张松)',photo:'/members/zhang-song.jpg'},
+  {name:'Haojie Peng (彭浩杰)',photo:'/members/peng-haojie.jpg'},
  ]}
 ];
