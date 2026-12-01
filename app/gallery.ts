@@ -88,6 +88,13 @@ export const galleryItems:GalleryItem[] = [
       imageAlt:'Graduate Assistantship Star nomination award certificate from Zhejiang Gongshang University',
     }],
   },
+  {
+    id:'xidian-outstanding-student-2022', title:'Xidian University · Outstanding Student (2021–2022)', category:'awards', date:'2022-10',
+    photos:[{
+      image:'/gallery/xidian-outstanding-student-2022.webp', thumbnail:'/gallery/thumbs/xidian-outstanding-student-2022.webp', width:1439, height:1024,
+      imageAlt:'Xidian University Outstanding Student certificate for the 2021–2022 academic year',
+    }],
+  },
 ];
 
 export const galleryAlbums = galleryItems.filter(item => item.photos.length > 1);
