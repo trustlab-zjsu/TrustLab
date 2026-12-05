@@ -439,7 +439,7 @@ export const memberGroups:{id:string;title:string;members:Member[]}[] = [
   {name:'Chengyu Wu (吴承宇)',photo:'/members/wu-chengyu.jpg',year:'2024',research:'Blockchain & Smart Contract Security',homepage:'XXX',email:'XXX'},
   {name:'Siru Pan (潘思茹)',photo:'/members/pan-siru.jpg'},
   {name:'Ziqi Wu (吴子琦)',photo:'/members/wu-ziqi.jpg'},
-  {name:'Song Zhang (张松)',photo:'/members/zhang-song.jpg',year:'2026',research:'LLM Safety & Security',hompage:'XXX',email:'XXX'},
+  {name:'Song Zhang (张松)',photo:'/members/zhang-song.jpg',year:'2026',research:'LLM Safety & Security',homepage:'XXX',email:'XXX'},
   {name:'Haojie Peng (彭浩杰)',photo:'/members/peng-haojie.jpg'},
  ]}
 ];
