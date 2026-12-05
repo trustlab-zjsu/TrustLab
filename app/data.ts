@@ -437,9 +437,9 @@ export const memberGroups:{id:string;title:string;members:Member[]}[] = [
  ]},
  {id:'undergraduates',title:'Undergraduate Students',members:[
   {name:'Chengyu Wu (吴承宇)',photo:'/members/wu-chengyu.jpg',year:'2024',research:'Blockchain & Smart Contract Security',homepage:'XXX',email:'XXX'},
-  {name:'Siru Pan (潘思茹)',photo:'/members/pan-siru.jpg'},
+  {name:'Siru Pan (潘思茹)',photo:'/members/pan-siru.jpg',year:'2025',research:'LLM Safety & Security',homepage:'XXX',email:'XXX'},
   {name:'Ziqi Wu (吴子琦)',photo:'/members/wu-ziqi.jpg',year:'2026',research:'Blockchain & Smart Contract Security',homepage:'XXX',email:'XXX'},
   {name:'Song Zhang (张松)',photo:'/members/zhang-song.jpg',year:'2026',research:'LLM Safety & Security',homepage:'XXX',email:'XXX'},
-  {name:'Haojie Peng (彭浩杰)',photo:'/members/peng-haojie.jpg'},
+  {name:'Haojie Peng (彭浩杰)',photo:'/members/peng-haojie.jpg',year:'2025',research:'Trustworthy Agent Systems',homepage:'XXX',email:'XXX'},
  ]}
 ];
