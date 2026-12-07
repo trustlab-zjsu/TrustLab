@@ -441,5 +441,6 @@ export const memberGroups:{id:string;title:string;members:Member[]}[] = [
   {name:'Ziqi Wu (吴子琦)',photo:'/members/wu-ziqi.jpg',year:'2026',research:'Blockchain & Smart Contract Security',homepage:'XXX',email:'XXX'},
   {name:'Song Zhang (张松)',photo:'/members/zhang-song.jpg',year:'2026',research:'LLM Safety & Security',homepage:'XXX',email:'XXX'},
   {name:'Haojie Peng (彭浩杰)',photo:'/members/peng-haojie.jpg',year:'2025',research:'Trustworthy Agent Systems',homepage:'XXX',email:'XXX'},
+  {name:'Chengxiang Hu (胡程翔)',photo:'/members/hu-chengxiang.jpg',year:'2025',research:'Trustworthy Agent Systems',homepage:'XXX',email:'XXX'},
  ]}
 ];
