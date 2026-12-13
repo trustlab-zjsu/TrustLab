@@ -363,6 +363,14 @@ const publicationNewsDates:Record<string,string> = {
 // Historical paper entries describe publication, not unverified acceptance dates.
 const newsItems:NewsItem[] = [
  {
+  id:'qian-bcra-youth-editorial-2026',date:'2026-12-14',dateLabel:'Posted',
+  title:'Peng Qian appointed Youth Editorial Board Member of Blockchain: Research and Applications',
+  body:'Peng Qian, head of the TrustLab team, has been selected as a Youth Editorial Board Member of the international journal Blockchain: Research and Applications (BCRA). He will participate in organizing peer review, planning special topics, and safeguarding the academic quality of submitted manuscripts, serving from December 2026 to December 2028.',
+  image:'/news/qian-bcra-youth-editorial-2026.png',
+  imageAlt:'Certificate of Appointment awarding Dr. Peng Qian the Youth Editorial Board Member position at Blockchain: Research and Applications, December 2026 to December 2028',
+  imageWidth:1693,imageHeight:1344
+ },
+ {
   id:'halluprop-aaai-2027',date:'2026-12-01',dateLabel:'Posted',
   title:'HalluProp accepted at AAAI 2027',
   body:'“Before Agents Speak: Pre-hoc Failure Risk Inference in Multi-Agent Systems” has been accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). HalluProp estimates which agents are likely to fail and how hallucination risks may spread before the agents interact.',
