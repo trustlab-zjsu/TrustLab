@@ -132,6 +132,13 @@ export type SelectedPublication = {id:string;title:string;authors:string;venue:s
 // The supervisor profile displays this selection; the full catalogue adds other published papers.
 // Conference details and publisher/author records were checked against the supplied bibliography.
 export const supervisorPublications:SelectedPublication[] = [
+  {
+  id: 'halluprop',title: 'Before Agents Speak: Pre-hoc Failure Risk Inference in Multi-Agent Systems',
+  authors: 'Shi Lin, Chenpei Wang, Peng Qian, Dezhang Kong, Minghao Li, Yufeng Li, Xun Wang',
+  venue: 'AAAI Conference on Artificial Intelligence (AAAI)',year: 2027,
+  publicationKind: 'conference',researchAreas: ['agent-trust'],
+  paper: 'https://arxiv.org/abs/2607.26836'
+ },
  {
   id:'echofuzz',title:'EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models',
   authors:'Juanen Li, Peng Qian, Guanyan Li, Rui Wang, Peixin Wang, Zhiqing Tang, Fuchen Ma, Yuanliang Chen, Lun Zhang',
