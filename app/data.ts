@@ -217,6 +217,7 @@ export const researchCode = [
 ];
 
 const publicationHighlights:Record<string,{name:string;venue:string;code?:string;imageSource?:string}> = {
+ halluprop:{name:'HalluProp',venue:'AAAI 2027',code:'https://github.com/trustlab-zjsu/HalluProp'},
  echofuzz:{name:'EchoFuzz',venue:'ICSE 2026',code:'https://github.com/trustlab-zjsu/EchoFuzz'},
  freewavm:{name:'FreeWavm',venue:'ISSTA 2025',code:'https://github.com/trustlab-zjsu/FreeWavm',imageSource:'https://www.techflowpost.com/article/24669'},
  mufuzz:{name:'MuFuzz',venue:'ICDE 2024',code:'https://github.com/trustlab-zjsu/MuFuzz'},
