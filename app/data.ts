@@ -135,7 +135,7 @@ export const supervisorPublications:SelectedPublication[] = [
   {
   id: 'halluprop',title: 'Before Agents Speak: Pre-hoc Failure Risk Inference in Multi-Agent Systems',
   authors: 'Shi Lin, Chenpei Wang, Peng Qian, Dezhang Kong, Minghao Li, Yufeng Li, Xun Wang',
-  venue: 'AAAI Conference on Artificial Intelligence (AAAI)',year: 2027,
+  venue: 'AAAI Conference on Artificial Intelligence (AAAI)',year: 2027,corresponding:true,
   publicationKind: 'conference',researchAreas: ['agent-trust'],
   paper: 'https://arxiv.org/abs/2607.26836'
  },
